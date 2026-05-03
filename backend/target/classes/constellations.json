@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Orion",
+    "type": "constellation",
+    "stars": 7,
+    "description": "The Hunter - One of the most recognizable constellations"
+  },
+  {
+    "name": "Ursa Major",
+    "type": "constellation",
+    "stars": 7,
+    "description": "The Great Bear - Contains the Big Dipper asterism"
+  },
+  {
+    "name": "Ursa Minor",
+    "type": "constellation",
+    "stars": 7,
+    "description": "The Little Bear - Contains Polaris, the North Star"
+  },
+  {
+    "name": "Cassiopeia",
+    "type": "constellation",
+    "stars": 5,
+    "description": "The Queen - Distinctive W or M shape"
+  },
+  {
+    "name": "Draco",
+    "type": "constellation",
+    "stars": 9,
+    "description": "The Dragon - Winds between the two bears"
+  },
+  {
+    "name": "Cygnus",
+    "type": "constellation",
+    "stars": 5,
+    "description": "The Swan - Also known as the Northern Cross"
+  },
+  {
+    "name": "Lyra",
+    "type": "constellation",
+    "stars": 5,
+    "description": "The Lyre - Contains the bright star Vega"
+  },
+  {
+    "name": "Aquila",
+    "type": "constellation",
+    "stars": 5,
+    "description": "The Eagle - Contains the bright star Altair"
+  },
+  {
+    "name": "Scorpius",
+    "type": "constellation",
+    "stars": 8,
+    "description": "The Scorpion - Contains the red supergiant Antares"
+  },
+  {
+    "name": "Leo",
+    "type": "constellation",
+    "stars": 6,
+    "description": "The Lion - Contains the bright star Regulus"
+  },
+  {
+    "name": "Gemini",
+    "type": "constellation",
+    "stars": 6,
+    "description": "The Twins - Castor and Pollux"
+  },
+  {
+    "name": "Taurus",
+    "type": "constellation",
+    "stars": 5,
+    "description": "The Bull - Contains the Pleiades star cluster"
+  },
+  {
+    "name": "Andromeda",
+    "type": "constellation",
+    "stars": 5,
+    "description": "The Princess - Contains the Andromeda Galaxy"
+  },
+  {
+    "name": "Perseus",
+    "type": "constellation",
+    "stars": 6,
+    "description": "The Hero - Contains the variable star Algol"
+  },
+  {
+    "name": "Pegasus",
+    "type": "constellation",
+    "stars": 4,
+    "description": "The Winged Horse - Great Square of Pegasus"
+  },
+  {
+    "name": "Sirius",
+    "type": "star",
+    "stars": 1,
+    "description": "The brightest star in the night sky"
+  },
+  {
+    "name": "Vega",
+    "type": "star",
+    "stars": 1,
+    "description": "Fifth brightest star, part of Summer Triangle"
+  },
+  {
+    "name": "Arcturus",
+    "type": "star",
+    "stars": 1,
+    "description": "Fourth brightest star, orange giant"
+  },
+  {
+    "name": "Rigel",
+    "type": "star",
+    "stars": 1,
+    "description": "Blue supergiant in Orion"
+  },
+  {
+    "name": "Betelgeuse",
+    "type": "star",
+    "stars": 1,
+    "description": "Red supergiant in Orion"
+  },
+  {
+    "name": "Polaris",
+    "type": "star",
+    "stars": 1,
+    "description": "The North Star"
+  },
+  {
+    "name": "Aldebaran",
+    "type": "star",
+    "stars": 1,
+    "description": "Orange giant, eye of Taurus"
+  },
+  {
+    "name": "Antares",
+    "type": "star",
+    "stars": 1,
+    "description": "Red supergiant in Scorpius"
+  },
+  {
+    "name": "Pleiades",
+    "type": "star_cluster",
+    "stars": 7,
+    "description": "Seven Sisters - Open star cluster"
+  },
+  {
+    "name": "Hyades",
+    "type": "star_cluster",
+    "stars": 5,
+    "description": "Nearest open cluster to Earth"
+  }
+]
